@@ -1,0 +1,29 @@
+
+# Virtual environments
+env/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# dotenv files
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Python environment
+.python-version
+
+# Logs
+*.log
